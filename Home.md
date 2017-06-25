@@ -6,10 +6,11 @@ Current mod list is:
 
 * Creepier Atmosphere mod
 * Any Team
-* Egg Spawning Rebalance
 * Wraith Fade
 * Third Person Aliens
 * Prowler
 * Mod Panels
 * Hades Device
 * Healing Field
+* Egg Spawning Rebalance
+* Whip Rebalance
