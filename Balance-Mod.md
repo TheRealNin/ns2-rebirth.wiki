@@ -1,6 +1,6 @@
 The Rebirth Balance Mod
 
-All modders progress until they create a balance mod.
+All modders progress until they create a balance mod. This one is created in response to all the other Rebirth mods affecting the game.
 
 * Hydras health nerfed by 90%
 * Hydras are now free
