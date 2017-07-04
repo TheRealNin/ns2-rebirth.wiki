@@ -15,6 +15,8 @@ All modders progress until they create a balance mod. This one is created in res
 
 * Marines walk backwards at the same speed as sideways
 
+* Grenades from the Grenade Launcher lose their ability to explode on impact after bouncing (prevents spam around corners)
+
 Still left to do:
 
 * Marine printing time increased based on armor and weapons upgrades
