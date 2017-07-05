@@ -14,3 +14,5 @@ Current mod list is:
 * Healing Field
 * Egg Spawning Rebalance
 * Whip Rebalance
+
+Want to help out the wiki? [[List of changes]] needs filling in!
