@@ -7,6 +7,10 @@ Prowler takes over the combat abilities of the drifter.
 The fade has been largely reworked and is now called the Wraith Fade.
 ## Power
 Rooms begin unpowered, except for the starting room of a marine team. All marine commanders can see the status of all power nodes.
+## Medpacks
+Medpacks have been removed. A new ability call "healing field" provides 300HP over 3 seconds for marine commanders.
+## New structure: Hades Device
+A new Marine structure has been added. Constructed by the commander and armed by a marine, it can explode and kill almost any structure or player in it's blast radius - friend or foe.
 ## Atmosphere
 Unpowered rooms are darker. Flashlights are much brighter. Alien structures emit light.
 ## GUI
