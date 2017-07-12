@@ -17,7 +17,9 @@ All modders progress until they create a balance mod. This one is created in res
 
 * Grenades from the Grenade Launcher lose their ability to explode on impact after bouncing (prevents spam around corners)
 
-Still left to do:
+* Cluster grenades do 40% extra damage
+
+Still left to do and NOT DONE:
 
 * Marine printing time increased based on armor and weapons upgrades
 
