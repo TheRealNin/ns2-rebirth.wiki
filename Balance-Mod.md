@@ -2,6 +2,7 @@ The Rebirth Balance Mod
 
 All modders progress until they create a balance mod. This one is created in response to all the other Rebirth mods affecting the game.
 
+
 * Hydras health nerfed significantly (down to 50 HP from 400 HP), but now mature significantly (up to 200 HP) over time.
 * Hydras are now 0.5 res
 * Hydras auto-build
@@ -24,6 +25,8 @@ All modders progress until they create a balance mod. This one is created in res
 * Nanoshield reduces all damage by 50% (up from 32%)
 
 * Welder and Axe damage increased significantly
+
+* Interface change for aliens that make it more obvious what life forms have already been evolved by their team. Some may say this isn't a balance change. Perhaps it's not.
 
 Still left to do and NOT DONE:
 
