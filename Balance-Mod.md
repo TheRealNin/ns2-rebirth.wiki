@@ -23,12 +23,6 @@ All modders progress until they create a balance mod. This one is created in res
 
 Still left to do and NOT DONE:
 
-* Marine printing time increased based on armor and weapons upgrades
+* Skulks should spawn with their previous upgrades
 
-* Alien respawn gestation increases based on biomass
-
-* Jetpack fuel use reduced by 50%. Regen only occurs when you are on the ground.
-
-* Skulks now spawn with their previous upgrades
-
-* Shades now provide perfect invisibility to players
+* Shades should provide perfect invisibility to players
