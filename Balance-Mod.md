@@ -30,3 +30,5 @@ Still left to do and NOT DONE:
 * Skulks should spawn with their previous upgrades
 
 * Shades should provide perfect invisibility to players
+
+* Marine infantry portals should speed up printing as more players join a server
