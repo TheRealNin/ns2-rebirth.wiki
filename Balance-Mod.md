@@ -5,7 +5,7 @@ All modders progress until they create a balance mod. This one is created in res
 * Hydras health nerfed significantly (down to 50 HP from 400 HP), but now mature significantly (up to 200 HP) over time.
 * Hydras are now 0.5 res
 * Hydras auto-build
-* Hydras shoot faster, but deal less damage overall.
+* Hydras shoot faster and non-randomly, but deal less damage per shot and less damage over time.
 
 * Bullets have a damage falloff starting at 6 meters (does not include lerk spikes). 6 meters is far.
 
