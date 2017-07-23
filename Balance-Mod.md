@@ -19,6 +19,8 @@ All modders progress until they create a balance mod. This one is created in res
 
 * Cluster grenades do 40% extra damage
 
+* Shotguns have a much smaller spread, but deal less damage per pellet
+
 Still left to do and NOT DONE:
 
 * Marine printing time increased based on armor and weapons upgrades
