@@ -23,6 +23,8 @@ All modders progress until they create a balance mod. This one is created in res
 
 * Nanoshield reduces all damage by 50% (up from 32%)
 
+* Welder and Axe damage increased significantly
+
 Still left to do and NOT DONE:
 
 * Skulks should spawn with their previous upgrades
