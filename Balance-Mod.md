@@ -21,6 +21,8 @@ All modders progress until they create a balance mod. This one is created in res
 
 * Shotguns have a much smaller spread, but deal less damage per pellet
 
+* Nanoshield reduces all damage by 50% (up from 32%)
+
 Still left to do and NOT DONE:
 
 * Skulks should spawn with their previous upgrades
