@@ -2,7 +2,7 @@ The Rebirth Balance Mod
 
 All modders progress until they create a balance mod. This one is created in response to all the other Rebirth mods affecting the game.
 
-* Hydras health nerfed significantly, but now mature significantly over time.
+* Hydras health nerfed significantly (down to 50 HP from 400 HP), but now mature significantly (up to 200 HP) over time.
 * Hydras are now 0.5 res
 * Hydras auto-build
 * Hydras shoot faster, but deal less damage overall.
