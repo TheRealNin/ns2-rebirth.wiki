@@ -16,7 +16,7 @@ All modders progress until they create a balance mod. This one is created in res
 
 * Marines walk backwards at the same speed as sideways
 
-* Grenades from the Grenade Launcher lose their ability to explode on impact after bouncing (prevents spam around corners)
+* Grenades from the Grenade Launcher lose their ability to explode on impact after bouncing (prevents spam around corners and skidding along the ground). They also lose their "size" so it's easier to predict their bounces.
 
 * Cluster grenades do 40% extra damage
 
