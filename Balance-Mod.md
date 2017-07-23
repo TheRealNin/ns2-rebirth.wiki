@@ -1,4 +1,4 @@
-The Rebirth Balance Mod
+The Rebirth Balance Mod is designed to be run with the entire Rebirth project.
 
 All modders progress until they create a balance mod. This one is created in response to all the other Rebirth mods affecting the game.
 
