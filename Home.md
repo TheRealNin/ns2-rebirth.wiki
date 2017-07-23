@@ -14,5 +14,7 @@ Current mod list is:
 * Healing Field
 * Egg Spawning Rebalance
 * Whip Rebalance
+* Nin's Balance Mod
+* Fade Acid Rocket
 
 Want to help out the wiki? [[List of changes]] needs filling in!
