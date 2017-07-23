@@ -7,7 +7,7 @@ All modders progress until they create a balance mod. This one is created in res
 * Hydras auto-build
 * Hydras shoot faster, but deal less damage overall.
 
-* Bullets have a damage falloff starting at 10 meters (does not include lerk spikes). 10 meters is far.
+* Bullets have a damage falloff starting at 6 meters (does not include lerk spikes). 6 meters is far.
 
 * Babblers no longer have any damage resistance, but their health has increased 50%. It still takes 2 rifle bullets to kill them, but a rail gun can now one-shot them.
 
