@@ -28,6 +28,8 @@ All modders progress until they create a balance mod. This one is created in res
 
 * Interface change for aliens that make it more obvious what life forms have already been evolved by their team. Some may say this isn't a balance change. Perhaps it's not.
 
+* Railgun exos do 15% less damage to marine (humans, not exos)
+
 Still left to do and NOT DONE:
 
 * Skulks should spawn with their previous upgrades
